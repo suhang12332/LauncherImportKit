@@ -25,13 +25,3 @@ A SwiftUI Swift Package for importing Minecraft instances from third-party launc
 - `LauncherImportConfiguration`: host-app callbacks and bindings
 - `ImportLauncherType`, `ImportModLoader`, `ImportInstanceInfo`: shared models
 
-## Localization
-
-UI strings are defined in `Localizable.xcstrings` and resolved from the package bundle via `Bundle.module`.
-
-`ar`, `da`, `de`, `en`, `es`, `fi`, `fr`, `hi`, `it`, `ja`, `ko`, `nb`, `nl`, `pl`, `pt`, `ru`, `sv`, `th`, `tr`, `vi`, `zh-Hans`, `zh-Hant`
-
-## Requirements
-
-- Swift 5.9
-- macOS 14
